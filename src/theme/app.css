@@ -1,0 +1,180 @@
+:root {
+  --qs-primary: #5b5bf0;
+  --qs-accent: #ffb020;
+  --qs-success: #2dd36f;
+  --qs-surface: var(--ion-card-background, #ffffff);
+}
+
+.qs-hero {
+  background: linear-gradient(135deg, #5b5bf0 0%, #8a5bf0 100%);
+  color: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 12px;
+}
+
+.qs-hero h2 {
+  margin: 0 0 4px;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.qs-hero .qs-sub {
+  opacity: 0.9;
+  font-size: 0.9rem;
+}
+
+.qs-stat-row {
+  display: flex;
+  gap: 10px;
+  margin: 12px;
+}
+
+.qs-stat {
+  flex: 1;
+  background: var(--qs-surface);
+  border-radius: 14px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.qs-stat .qs-stat-value {
+  font-size: 1.4rem;
+  font-weight: 700;
+  display: block;
+}
+
+.qs-stat .qs-stat-label {
+  font-size: 0.75rem;
+  color: var(--ion-color-medium);
+}
+
+.qs-xp-track {
+  height: 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.qs-xp-fill {
+  height: 100%;
+  background: var(--qs-accent);
+  border-radius: 8px;
+  transition: width 0.3s ease;
+}
+
+.qs-section-title {
+  font-weight: 700;
+  margin: 16px 12px 4px;
+  font-size: 1.05rem;
+}
+
+.qs-xp-badge {
+  background: var(--qs-accent);
+  color: #4a3000;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.qs-week {
+  display: flex;
+  gap: 6px;
+  padding: 12px;
+  overflow-x: auto;
+}
+
+.qs-day {
+  flex: 1;
+  min-width: 44px;
+  border-radius: 12px;
+  padding: 10px 4px;
+  text-align: center;
+  background: var(--qs-surface);
+  border: 2px solid transparent;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.qs-day.qs-day-done {
+  background: rgba(45, 211, 111, 0.15);
+  border-color: var(--qs-success);
+}
+
+.qs-day.qs-day-selected {
+  border-color: var(--qs-primary);
+}
+
+.qs-day .qs-day-name {
+  font-size: 0.7rem;
+  color: var(--ion-color-medium);
+}
+
+.qs-day .qs-day-num {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.qs-day .qs-day-mark {
+  font-size: 0.85rem;
+  height: 1.1em;
+}
+
+.qs-challenge-card {
+  margin: 12px;
+  border-radius: 16px;
+}
+
+.qs-badges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 10px;
+  padding: 12px;
+}
+
+.qs-badge {
+  background: var(--qs-surface);
+  border-radius: 14px;
+  padding: 12px 6px;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.qs-badge.qs-badge-locked {
+  opacity: 0.35;
+  filter: grayscale(1);
+}
+
+.qs-badge .qs-badge-emoji {
+  font-size: 1.8rem;
+}
+
+.qs-badge .qs-badge-name {
+  font-size: 0.72rem;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.qs-celebration {
+  text-align: center;
+  padding: 28px 20px;
+}
+
+.qs-celebration .qs-celebration-emoji {
+  font-size: 4rem;
+}
+
+.qs-celebration .qs-celebration-xp {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--qs-primary);
+  margin: 8px 0;
+}
+
+.qs-mission-done .qs-mission-title {
+  text-decoration: line-through;
+  color: var(--ion-color-medium);
+}
